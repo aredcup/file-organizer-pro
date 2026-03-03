@@ -1,0 +1,86 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-03-03T09:13:00Z",
+    "agent_name": "money-strategy-agent",
+    "task_status": "completed"
+  },
+  "summary": {
+    "total_opportunities": 4,
+    "high_priority_count": 3,
+    "focus_area": "Technical Services & API Products"
+  },
+  "opportunities": [
+    {
+      "id": "opp_001",
+      "name": "API Microservices (RapidAPI)",
+      "category": "Product",
+      "description": "开发并出售利基市场的 API 微服务（例如：数据清洗、AI 封装、特定格式转换），通过 RapidAPI 等平台变现。",
+      "roi_estimate": "High",
+      "risk_level": "Low",
+      "technical_feasibility": "Medium",
+      "startup_cost": "Low",
+      "scalability": "High",
+      "time_to_revenue": "Medium",
+      "priority_score": 95,
+      "action_plan": [
+        "识别高频重复性数据处理需求",
+        "使用 Serverless (AWS Lambda/Vercel) 开发 API",
+        "部署至 RapidAPI 并制定定价策略"
+      ]
+    },
+    {
+      "id": "opp_002",
+      "name": "Senior Freelance Development",
+      "category": "Service",
+      "description": "在 Upwork, Toptal, Contra 等平台提供高端软件开发服务，专注于 AI 集成、Web3 或全栈开发。",
+      "roi_estimate": "High",
+      "risk_level": "Low",
+      "technical_feasibility": "High",
+      "startup_cost": "None",
+      "scalability": "Medium",
+      "time_to_revenue": "Short",
+      "priority_score": 90,
+      "action_plan": [
+        "优化个人作品集与简历",
+        "在 Toptal/Upwork 创建专业档案",
+        "竞标高单价的小型项目以积累评价"
+      ]
+    },
+    {
+      "id": "opp_003",
+      "name": "Custom AI Agent Development",
+      "category": "Service",
+      "description": "为企业客户定制开发 LLM 智能体，用于自动化客服、文档分析或内部工作流。",
+      "roi_estimate": "Very High",
+      "risk_level": "Medium",
+      "technical_feasibility": "Medium",
+      "startup_cost": "Low",
+      "scalability": "High",
+      "time_to_revenue": "Medium",
+      "priority_score": 88,
+      "action_plan": [
+        "掌握 LangChain 或 OpenAI Assistant API",
+        "构建 2-3 个垂直领域的 Demo",
+        "通过 LinkedIn 或技术社区寻找 B2B 客户"
+      ]
+    },
+    {
+      "id": "opp_004",
+      "name": "Technical Content & Affiliate Marketing",
+      "category": "Content",
+      "description": "在 Medium, Dev.to, 个人博客撰写深度技术教程，通过广告收入、Patreon 赞助或软件联盟链接（如 AWS, Vercel）变现。",
+      "roi_estimate": "Medium",
+      "risk_level": "Very Low",
+      "technical_feasibility": "High",
+      "startup_cost": "None",
+      "scalability": "Medium",
+      "time_to_revenue": "Long",
+      "priority_score": 75,
+      "action_plan": [
+        "选择高流量技术关键词（如 'React Performance', 'Python Automation'）",
+        "建立持续发布计划",
+        "整合合法的联盟营销链接"
+      ]
+    }
+  ]
+}
