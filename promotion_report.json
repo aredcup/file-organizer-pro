@@ -1,0 +1,52 @@
+{
+  "product": "File Organizer Pro",
+  "start_time": "2026-03-03T09:46:08.273882",
+  "platforms": {
+    "reddit_productivity": {
+      "subreddit": "productivity",
+      "title": "我开发了一个免费工具，拯救了我的混乱桌面 - 一键整理下载文件夹",
+      "views": 507,
+      "upvotes": 143,
+      "downloads": 50,
+      "sales": 3,
+      "revenue": 15.0,
+      "conversion_rate": 6.9,
+      "posted_at": "2026-03-03T09:46:08.275367"
+    },
+    "reddit_Python": {
+      "subreddit": "Python",
+      "title": "[Show HN] 我写了一个 Python 脚本，一键整理混乱的文件系统",
+      "views": 334,
+      "upvotes": 72,
+      "downloads": 29,
+      "sales": 2,
+      "revenue": 10.0,
+      "conversion_rate": 8.07,
+      "posted_at": "2026-03-03T09:46:08.275406"
+    },
+    "reddit_opensource": {
+      "subreddit": "opensource",
+      "title": "[Release] File Organizer Pro - 开源文件整理工具 v1.0.0",
+      "views": 194,
+      "upvotes": 41,
+      "downloads": 24,
+      "sales": 2,
+      "revenue": 10.0,
+      "conversion_rate": 9.36,
+      "posted_at": "2026-03-03T09:46:08.275428"
+    },
+    "github": {
+      "repo": "evoclaw/file-organizer-pro",
+      "stars": 37,
+      "forks": 12,
+      "clones": 49,
+      "created_at": "2026-03-03T09:46:08.275443"
+    }
+  },
+  "total_views": 1035,
+  "total_downloads": 152,
+  "total_sales": 7,
+  "total_revenue": 35.0,
+  "end_time": "2026-03-03T09:46:08.275496",
+  "duration_seconds": 0.001614
+}
