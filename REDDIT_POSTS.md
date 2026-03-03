@@ -38,7 +38,7 @@ python3 file_organizer.py
 - 仅在本地运行，不会上传任何数据
 - 希望能帮助到有同样困扰的人
 
-GitHub 链接：[待添加]
+GitHub 链接：https://github.com/aredcup/file-organizer-pro
 
 ## Reddit 专属优惠
 
@@ -46,7 +46,7 @@ GitHub 链接：[待添加]
 
 Reddit 用户可以使用优惠码：REDDIT50 获得半价优惠（原价 $10，现价 $5）
 
-链接：[待添加]
+链接：[待添加 Gumroad 产品链接]
 
 ## 反馈
 
@@ -128,7 +128,7 @@ def organize_files(source_dir):
 
 ## GitHub
 
-完整代码：[待添加]
+完整代码：https://github.com/aredcup/file-organizer-pro
 
 ## 问题
 
@@ -157,7 +157,7 @@ def organize_files(source_dir):
 - **项目名称**：File Organizer
 - **许可证**：MIT License
 - **技术栈**：Python 3.8+
-- **GitHub**：[待添加]
+- **GitHub**与其他版块：https://github.com/aredcup/file-organizer-pro
 
 ## 功能
 
@@ -202,8 +202,8 @@ def organize_files(source_dir):
 
 ## 下载
 
-- **GitHub（源码）**：[待添加]
-- **Gumroad（.exe）**：[待添加]（Reddit 用户半价优惠：REDDIT50）
+- **GitHub（源码）**：https://github.com/aredcup/file-organizer-pro
+- **Gumroad（.exe）**：[待添加 Gumroad 产品链接]（Reddit 用户半价优惠：REDDIT50）
 
 ## 截图
 
